@@ -230,16 +230,19 @@ Retries with exponential backoff are used for rate-limited responses (HTTP 429) 
 ```
 Papers Introduction Assimilator/
 │
-├── extract_intros_grobid_parallel.py   ← STAGE 1: Extract introductions from PDFs
-├── build_folders_drafts_tight_cite.py  ← STAGE 2 (recommended): Synthesise draft with citation verification
-├── build_folder_drafts_flex_cite.py    ← STAGE 2 (simpler): Synthesise draft, keep all LLM citations
-├── server_manager.py                   ← Helper: Start/stop GROBID Docker container automatically
-├── inspect_tei.py                      ← Debug utility: inspect a TEI XML file
+├── README.md                               ← This guide
 │
-├── run_intros.ps1                      ← PowerShell launcher for Stage 1
-├── build_folder_drafts.ps1             ← PowerShell launcher for Stage 2
+├── src/
+│   ├── extract_intros_grobid_parallel.py   ← STAGE 1: Extract introductions from PDFs
+│   ├── build_folders_drafts_tight_cite.py  ← STAGE 2 (recommended): Synthesise draft with citation verification
+│   ├── build_folder_drafts_flex_cite.py    ← STAGE 2 (simpler): Synthesise draft, keep all LLM citations
+│   ├── server_manager.py                   ← Helper: Start/stop GROBID Docker container automatically
+│   ├── inspect_tei.py                      ← Debug utility: inspect a TEI XML file
+│   │
+│   ├── run_intros.ps1                      ← PowerShell launcher for Stage 1
+│   └── build_folder_drafts.ps1             ← PowerShell launcher for Stage 2
 │
-└── Archive/                            ← Old/experimental versions (not used)
+└── Archive/                                ← Old/experimental versions (not used)
 ```
 
 ---
@@ -324,6 +327,12 @@ $env:ANTHROPIC_API_KEY = "sk-ant-..."
 ---
 
 ## 5. Quick-Start Guide (Step-by-Step)
+
+> **Note:** All scripts are in the `src` folder. Run every command in this guide from there. In a terminal opened at the project root, first run:
+>
+> ```
+> cd src
+> ```
 
 ### Step 1: Prepare your PDF folder
 
