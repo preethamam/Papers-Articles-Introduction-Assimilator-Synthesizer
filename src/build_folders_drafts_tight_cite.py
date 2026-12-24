@@ -560,7 +560,7 @@ def _model_ctx_tokens(provider: str, model: str) -> int:
     # conservative defaults; adjust if you know exact windows
     if provider == "openai" and "4.1" in (model or ""):
         return 1_000_000
-    # e.g., Anthropic Claude 3.5 Sonnet ~200k
+    # e.g., Anthropic models ~200k
     return 200_000
 
 def _count_tokens(s: str, enc_name: str) -> int:
