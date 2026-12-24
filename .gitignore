@@ -2,3 +2,6 @@ __pycache__/
 
 .DS_Store
 Archive/
+
+# Private local notes (paths, test data locations)
+docs/local/
