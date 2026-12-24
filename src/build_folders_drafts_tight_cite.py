@@ -1248,7 +1248,7 @@ def main():
                 help="How many introductions to generate per folder (1 = current behavior).")
     ap.add_argument("--seed", type=int_or_none, default=None,
                     help="Optional base seed for run-to-run reproducibility; per-run seed = seed + (i-1).")
-    ap.add_argument("--fallback-cites", default=False,
+    ap.add_argument("--fallback-cites", default="False",
                     help="Whether to keep all citations in the fallback summary.")
     ap.add_argument("--bib-source", choices=["local", "web", "local-then-web"], default="web",
                 help="Where to obtain BibTeX for the [id]: blocks. "
