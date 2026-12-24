@@ -60,7 +60,12 @@ if ($Inputs.Count -gt 0) {
   $ArgsList += @("--inputs") + $Inputs
 }
 $ArgsList += @("--mode", $Mode, "--shard-words", $ShardWords, "--map-words", $MapWords, "--reduce-words", $ReduceWords,
-               "--runs", $Runs, "--seed", $Seed, "--fallback-cites", $Fallback_cites)
+               "--runs", $Runs, "--seed", $Seed)
+
+# Only the tight-cite script accepts --fallback-cites
+if ((Split-Path $PyScript -Leaf) -eq "build_folders_drafts_tight_cite.py") {
+  $ArgsList += @("--fallback-cites", $Fallback_cites)
+}
 
 # Add new synthesis args
 if ($Synthesize) {
