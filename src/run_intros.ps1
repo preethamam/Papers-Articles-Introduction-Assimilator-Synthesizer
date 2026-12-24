@@ -1,6 +1,9 @@
 #Requires -Version 5.1
 $ErrorActionPreference = "Stop"
 
+# Run from this script's own folder so it can be launched from anywhere
+Set-Location $PSScriptRoot
+
 # ── User settings ────────────────────────────────────────────────────────────
 # Add input folders (quotes handle spaces in paths):
 # "E:\Xtreme_Programming\Introduction Writer AI\Crack Generation - Civil",

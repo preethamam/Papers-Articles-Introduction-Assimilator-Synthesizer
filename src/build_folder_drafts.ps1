@@ -1,6 +1,9 @@
 #Requires -Version 5.1
 $ErrorActionPreference = "Stop"
 
+# Run from this script's own folder so it can be launched from anywhere
+Set-Location $PSScriptRoot
+
 # ── User settings ────────────────────────────────────────────────────────────
 # Parent directory that contains "<Name> (introductions)" folders:
 $OutDir     = "E:\Xtreme_Programming\Introduction Writer AI"
