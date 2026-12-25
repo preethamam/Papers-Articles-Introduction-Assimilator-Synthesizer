@@ -29,9 +29,11 @@ v2 must fix three problems in v1:
 1. Open a folder of PDFs on one subject.
 2. Extract the introduction from each paper.
 3. Review any papers flagged as doubtful.
-4. Generate several draft introductions with correct citations.
-5. Optionally combine drafts from several subjects into 1 to N final introductions.
-6. Edit the chosen draft, check its citations, and export it.
+4. Write a prompt that describes the introduction wanted.
+5. Generate several draft introductions that follow the prompt, with correct citations.
+6. Tune a draft with further prompts until it is right.
+7. Optionally combine drafts from several subjects into 1 to N final introductions.
+8. Edit the chosen draft, check its citations, and export it.
 
 ### Screens
 
@@ -41,7 +43,7 @@ v2 must fix three problems in v1:
 | Paper viewer               | Read individual PDFs                                           |
 | Statistics and metadata    | See the metadata and extraction status of every paper          |
 | Extraction                 | Start extraction, follow a progress bar, review flagged papers |
-| Draft synthesis            | Read, inspect and edit drafts                                  |
+| Draft synthesis            | Write prompts, then read, tune and edit drafts                 |
 | Final drafts               | Compare the 1 to N final introductions                         |
 | Citation review and export | Check each citation against its source, then export            |
 
@@ -54,6 +56,10 @@ v2 must fix three problems in v1:
 - Flag doubtful extractions for the user to review. Never fail silently.
 - Use fast text extraction first, and a vision language model (VLM) only for pages that need it.
 - Work without a GPU. The VLM can run locally or online.
+- Let the user choose how papers are read:
+  - **Automatic** (default): the app picks the best option for the user's computer.
+  - **Best accuracy:** PaddleOCR-VL for every page.
+  - **Faster:** Docling, with PaddleOCR-VL only for scanned papers.
 - Process papers in parallel. Target: 50 papers in 5 to 10 minutes.
 
 ### Citations
@@ -72,6 +78,18 @@ v2 must fix three problems in v1:
 - Offer a mode without an LLM, which selects sentences from the papers and needs no API key.
 - Let the user edit drafts. Save the edits and take them into account in later generations.
 - Process several folders in one run.
+
+### Prompt-guided synthesis
+
+- After extraction, collect the information from all the papers in the project (for example, 50) and send it to the LLM API together with the user's prompt.
+- Let the user describe the introduction in their own words, such as the topic, research gap, contributions, emphasis, structure, tone and length.
+- Synthesize across the papers: group related work, compare findings and lead to the research gap. Do not summarise the papers one by one.
+- Let the user tune a draft with follow-up prompts, such as "shorten the second paragraph" or "say more about GAN methods", for the whole draft or a selected part.
+- Keep each version with the prompt that produced it, so that the user can compare versions and go back.
+- Provide a default prompt that works without changes, and let the user save and reuse prompts.
+- Use only information from the papers and the user's prompt. The citation rules above apply to every version, including tuned ones, and a prompt cannot turn them off.
+- Show an estimated cost before each tuning request, as for a full run.
+- Let the user set a separate spending limit for tuning. Tuning does not count towards the $3 to $5 limit for a run.
 
 ### Models, cost and privacy
 
@@ -124,7 +142,7 @@ Check first: in v1's results, 12 introductions are under 1,500 characters and 14
 ## 8. Open questions
 
 - Which GUI framework should the app use?
-- Which VLM should be used, both locally and online?
+- Which online VLM should be offered? PaddleOCR-VL is the local one.
 - Which citation style should the Word export use in v2.0?
 - How will users without Python install and start the app?
 - Can the 5 to 10 minute target be met on a computer without a GPU, especially for scanned papers?
