@@ -5,3 +5,12 @@ Archive/
 
 # Private local notes (paths, test data locations)
 docs/local/
+
+# Projects made by the app, which hold text from papers
+*.sqlite
+*.sqlite-journal
+*.log
+
+# Python
+*.egg-info/
+.pytest_cache/

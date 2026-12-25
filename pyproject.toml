@@ -1,0 +1,20 @@
+[project]
+name = "assimilator"
+version = "2.0.0.dev0"
+description = "Turns a folder of research papers into a cited draft introduction"
+requires-python = ">=3.11"
+dependencies = ["pypdfium2>=5", "psutil>=5.9"]
+
+[project.optional-dependencies]
+docling = ["docling>=2.159"]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["assimilator*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

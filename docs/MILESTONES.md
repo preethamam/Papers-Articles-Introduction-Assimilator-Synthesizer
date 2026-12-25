@@ -2,12 +2,12 @@
 
 Progress towards v2.0. The full scope is in [REQUIREMENTS.md](REQUIREMENTS.md).
 
-**Now:** Milestone 1 finished, Milestone 2 next. Last updated: 2026-12-25.
+**Now:** Milestone 2. Last updated: 2026-12-25.
 
 | #  | Milestone         | Status      |
 | -- | ----------------- | ----------- |
 | 1  | Extraction test   | Done        |
-| 2  | Extraction engine | Not started |
+| 2  | Extraction engine | In progress |
 | 3  | References        | Not started |
 | 4  | First GUI         | Not started |
 | 5  | Drafting          | Not started |
@@ -35,12 +35,14 @@ Find the best tool for reading introductions from PDFs.
 
 Turn the test scripts into a reliable part of the app.
 
-- [ ] Extract full introductions from a folder of PDFs
-- [ ] Offer the Automatic, Best accuracy and Faster choices
-- [ ] Check the VLM's words against the text stored in the PDF, to catch invented words
-- [ ] Flag doubtful papers for review
-- [ ] Process papers in parallel (target: 50 papers in 5 to 10 minutes)
-- [ ] Test on a folder of 66 papers
+- [x] Extract full introductions from a folder of PDFs
+- [x] Offer the Automatic, Best accuracy and Faster choices
+- [x] Check the VLM's words against the text stored in the PDF, to catch invented words
+- [x] Flag doubtful papers for review
+- [x] Process papers in parallel (target: 50 papers in 5 to 10 minutes; about 8 minutes on one GPU)
+- [x] Use every GPU, or 80% of the processor threads when there is no GPU
+- [x] Run on a folder of 66 papers (58 ok, 8 to review, 0 failed)
+- [ ] Check a sample of those papers by hand
 
 ## 3. References
 
