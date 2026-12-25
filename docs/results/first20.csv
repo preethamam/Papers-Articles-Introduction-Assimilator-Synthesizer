@@ -1,0 +1,241 @@
+﻿stage,tool,paper,title,words_in_answer,found,clean,words,cites,pass
+first20_raw,PaddleOCR-VL,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,99.8,99.3,99.9,100.0,True
+first20_raw,PaddleOCR-VL,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,100.0,100.0,100.0,100.0,True
+first20_raw,PaddleOCR-VL,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,95.5,100.0,100.0,False
+first20_raw,PaddleOCR-VL,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,99.9,99.9,99.9,100.0,True
+first20_raw,PaddleOCR-VL,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,100.0,100.0,100.0,100.0,True
+first20_raw,PaddleOCR-VL,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_raw,PaddleOCR-VL,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,99.9,99.9,99.9,100.0,True
+first20_raw,PaddleOCR-VL,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.3,99.8,98.3,100.0,False
+first20_raw,PaddleOCR-VL,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_raw,PaddleOCR-VL,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.5,85.3,99.6,100.0,False
+first20_raw,PaddleOCR-VL,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,96.3,100.0,100.0,False
+first20_raw,PaddleOCR-VL,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_raw,PaddleOCR-VL,13,Computer-Generated Batik Crack in Real Time,224,100.0,97.8,100.0,,False
+first20_raw,PaddleOCR-VL,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.2,100.0,,True
+first20_raw,PaddleOCR-VL,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,99.2,56.7,100.0,,False
+first20_raw,PaddleOCR-VL,16,Extracting insights from the shape of complex data using topology,1109,100.0,100.0,100.0,,True
+first20_raw,PaddleOCR-VL,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.1,99.6,99.1,100.0,True
+first20_raw,PaddleOCR-VL,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,98.4,100.0,100.0,True
+first20_raw,PaddleOCR-VL,19,A behavioral model of cracks and its applications to CG,372,100.0,97.4,100.0,100.0,False
+first20_raw,PaddleOCR-VL,20,A transformation for extracting new descriptors of shape,805,99.8,99.8,99.8,100.0,True
+first20_raw,OvisOCR3,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,99.8,93.8,99.8,100.0,False
+first20_raw,OvisOCR3,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,100.0,89.3,100.0,100.0,False
+first20_raw,OvisOCR3,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,91.0,100.0,100.0,False
+first20_raw,OvisOCR3,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,95.4,100.0,100.0,False
+first20_raw,OvisOCR3,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,100.0,97.6,100.0,100.0,False
+first20_raw,OvisOCR3,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,98.7,100.0,100.0,True
+first20_raw,OvisOCR3,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,93.2,100.0,100.0,False
+first20_raw,OvisOCR3,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.4,93.1,98.5,100.0,False
+first20_raw,OvisOCR3,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_raw,OvisOCR3,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.5,71.9,99.7,100.0,False
+first20_raw,OvisOCR3,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,81.0,100.0,100.0,False
+first20_raw,OvisOCR3,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_raw,OvisOCR3,13,Computer-Generated Batik Crack in Real Time,224,100.0,82.1,100.0,,False
+first20_raw,OvisOCR3,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,99.9,97.8,99.9,,False
+first20_raw,OvisOCR3,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,98.9,54.3,99.8,,False
+first20_raw,OvisOCR3,16,Extracting insights from the shape of complex data using topology,1109,100.0,98.8,100.0,,True
+first20_raw,OvisOCR3,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.3,90.0,100.0,100.0,False
+first20_raw,OvisOCR3,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,97.9,100.0,100.0,False
+first20_raw,OvisOCR3,19,A behavioral model of cracks and its applications to CG,372,100.0,93.9,100.0,100.0,False
+first20_raw,OvisOCR3,20,A transformation for extracting new descriptors of shape,805,99.9,97.9,99.9,100.0,False
+first20_raw,Docling,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,100.0,95.7,100.0,100.0,False
+first20_raw,Docling,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,99.9,92.3,99.9,100.0,False
+first20_raw,Docling,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,94.2,100.0,100.0,False
+first20_raw,Docling,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,98.5,100.0,100.0,True
+first20_raw,Docling,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,99.8,99.9,99.8,100.0,True
+first20_raw,Docling,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_raw,Docling,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,95.0,100.0,100.0,False
+first20_raw,Docling,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.5,97.5,98.6,100.0,False
+first20_raw,Docling,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_raw,Docling,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.6,75.1,99.8,100.0,False
+first20_raw,Docling,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,86.1,100.0,100.0,False
+first20_raw,Docling,12,Rendering cracks in Batik,260,100.0,66.5,100.0,100.0,False
+first20_raw,Docling,13,Computer-Generated Batik Crack in Real Time,224,100.0,97.8,100.0,,False
+first20_raw,Docling,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,97.7,100.0,,False
+first20_raw,Docling,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,99.1,56.5,99.9,,False
+first20_raw,Docling,16,Extracting insights from the shape of complex data using topology,1109,99.8,99.6,99.8,,True
+first20_raw,Docling,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.0,99.9,99.0,100.0,True
+first20_raw,Docling,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,98.4,100.0,100.0,True
+first20_raw,Docling,19,A behavioral model of cracks and its applications to CG,372,92.5,93.0,94.1,100.0,False
+first20_raw,Docling,20,A transformation for extracting new descriptors of shape,805,98.4,98.4,100.0,100.0,False
+first20_raw,GROBID,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,81.5,88.6,83.6,75.0,False
+first20_raw,GROBID,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,99.9,93.9,99.9,100.0,False
+first20_raw,GROBID,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,100.0,100.0,100.0,True
+first20_raw,GROBID,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,97.9,100.0,100.0,False
+first20_raw,GROBID,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,99.8,99.3,99.8,100.0,True
+first20_raw,GROBID,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_raw,GROBID,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,97.8,100.0,97.0,False
+first20_raw,GROBID,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.5,100.0,98.5,100.0,False
+first20_raw,GROBID,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,0.0,0.0,0.0,0.0,False
+first20_raw,GROBID,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,0.0,0.0,0.0,0.0,False
+first20_raw,GROBID,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,78.3,98.4,78.8,60.0,False
+first20_raw,GROBID,12,Rendering cracks in Batik,260,18.1,100.0,18.1,100.0,False
+first20_raw,GROBID,13,Computer-Generated Batik Crack in Real Time,224,100.0,48.6,100.0,,False
+first20_raw,GROBID,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.8,100.0,,True
+first20_raw,GROBID,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,0.0,0.0,0.0,,False
+first20_raw,GROBID,16,Extracting insights from the shape of complex data using topology,1109,0.0,0.0,0.0,,False
+first20_raw,GROBID,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,0.0,0.0,0.0,0.0,False
+first20_raw,GROBID,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,0.0,0.0,0.0,0.0,False
+first20_raw,GROBID,19,A behavioral model of cracks and its applications to CG,372,0.0,0.0,0.0,0.0,False
+first20_raw,GROBID,20,A transformation for extracting new descriptors of shape,805,0.0,0.0,0.0,0.0,False
+first20_first_score,PaddleOCR-VL,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,99.8,99.6,99.8,100.0,True
+first20_first_score,PaddleOCR-VL,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,99.9,99.9,99.9,100.0,True
+first20_first_score,PaddleOCR-VL,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,99.9,99.9,99.9,100.0,True
+first20_first_score,PaddleOCR-VL,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.3,99.8,98.3,100.0,False
+first20_first_score,PaddleOCR-VL,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.5,99.9,99.5,100.0,True
+first20_first_score,PaddleOCR-VL,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,13,Computer-Generated Batik Crack in Real Time,224,100.0,100.0,100.0,,True
+first20_first_score,PaddleOCR-VL,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.9,100.0,,True
+first20_first_score,PaddleOCR-VL,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,99.2,58.5,100.0,,False
+first20_first_score,PaddleOCR-VL,16,Extracting insights from the shape of complex data using topology,1109,100.0,100.0,100.0,,True
+first20_first_score,PaddleOCR-VL,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.1,99.6,99.1,100.0,True
+first20_first_score,PaddleOCR-VL,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,19,A behavioral model of cracks and its applications to CG,372,100.0,100.0,100.0,100.0,True
+first20_first_score,PaddleOCR-VL,20,A transformation for extracting new descriptors of shape,805,99.8,99.8,99.8,100.0,True
+first20_first_score,OvisOCR3,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,99.8,99.4,99.8,100.0,True
+first20_first_score,OvisOCR3,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,100.0,98.4,100.0,100.0,True
+first20_first_score,OvisOCR3,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,100.0,100.0,100.0,True
+first20_first_score,OvisOCR3,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,99.0,100.0,100.0,True
+first20_first_score,OvisOCR3,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,100.0,100.0,100.0,100.0,True
+first20_first_score,OvisOCR3,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,99.4,100.0,100.0,True
+first20_first_score,OvisOCR3,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,100.0,100.0,100.0,True
+first20_first_score,OvisOCR3,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.4,99.9,98.4,100.0,False
+first20_first_score,OvisOCR3,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_first_score,OvisOCR3,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.5,99.9,99.5,100.0,True
+first20_first_score,OvisOCR3,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,92.0,100.0,100.0,False
+first20_first_score,OvisOCR3,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_first_score,OvisOCR3,13,Computer-Generated Batik Crack in Real Time,224,100.0,98.7,100.0,,True
+first20_first_score,OvisOCR3,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,99.9,99.1,99.9,,True
+first20_first_score,OvisOCR3,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,98.9,58.2,99.8,,False
+first20_first_score,OvisOCR3,16,Extracting insights from the shape of complex data using topology,1109,100.0,100.0,100.0,,True
+first20_first_score,OvisOCR3,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.0,91.2,99.1,100.0,False
+first20_first_score,OvisOCR3,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,100.0,100.0,100.0,True
+first20_first_score,OvisOCR3,19,A behavioral model of cracks and its applications to CG,372,100.0,100.0,100.0,100.0,True
+first20_first_score,OvisOCR3,20,A transformation for extracting new descriptors of shape,805,99.9,99.9,99.9,100.0,True
+first20_first_score,Docling,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,100.0,96.8,100.0,100.0,False
+first20_first_score,Docling,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,99.9,99.9,99.9,100.0,True
+first20_first_score,Docling,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,99.7,100.0,100.0,True
+first20_first_score,Docling,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,99.9,100.0,100.0,True
+first20_first_score,Docling,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,99.8,99.9,99.8,100.0,True
+first20_first_score,Docling,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_first_score,Docling,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,100.0,100.0,100.0,True
+first20_first_score,Docling,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.5,100.0,98.5,100.0,False
+first20_first_score,Docling,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_first_score,Docling,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.6,94.4,99.6,100.0,False
+first20_first_score,Docling,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,92.0,100.0,100.0,False
+first20_first_score,Docling,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_first_score,Docling,13,Computer-Generated Batik Crack in Real Time,224,100.0,100.0,100.0,,True
+first20_first_score,Docling,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.1,100.0,,True
+first20_first_score,Docling,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,99.1,58.4,99.9,,False
+first20_first_score,Docling,16,Extracting insights from the shape of complex data using topology,1109,99.8,99.6,99.8,,True
+first20_first_score,Docling,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.0,99.9,99.0,100.0,True
+first20_first_score,Docling,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,100.0,100.0,100.0,True
+first20_first_score,Docling,19,A behavioral model of cracks and its applications to CG,372,92.5,95.0,93.8,100.0,False
+first20_first_score,Docling,20,A transformation for extracting new descriptors of shape,805,98.4,98.4,100.0,100.0,False
+first20_first_score,GROBID,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,81.5,89.2,83.5,75.0,False
+first20_first_score,GROBID,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,99.9,99.9,99.9,100.0,True
+first20_first_score,GROBID,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,100.0,100.0,100.0,True
+first20_first_score,GROBID,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,97.9,100.0,100.0,False
+first20_first_score,GROBID,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,99.8,99.3,99.8,100.0,True
+first20_first_score,GROBID,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_first_score,GROBID,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,97.8,100.0,97.0,False
+first20_first_score,GROBID,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.5,100.0,98.5,100.0,False
+first20_first_score,GROBID,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,0.0,0.0,0.0,0.0,False
+first20_first_score,GROBID,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,0.0,0.0,0.0,0.0,False
+first20_first_score,GROBID,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,78.3,98.4,78.8,60.0,False
+first20_first_score,GROBID,12,Rendering cracks in Batik,260,18.1,100.0,18.1,100.0,False
+first20_first_score,GROBID,13,Computer-Generated Batik Crack in Real Time,224,100.0,48.6,100.0,,False
+first20_first_score,GROBID,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.8,100.0,,True
+first20_first_score,GROBID,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,0.0,0.0,0.0,,False
+first20_first_score,GROBID,16,Extracting insights from the shape of complex data using topology,1109,0.0,0.0,0.0,,False
+first20_first_score,GROBID,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,0.0,0.0,0.0,0.0,False
+first20_first_score,GROBID,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,0.0,0.0,0.0,0.0,False
+first20_first_score,GROBID,19,A behavioral model of cracks and its applications to CG,372,0.0,0.0,0.0,0.0,False
+first20_first_score,GROBID,20,A transformation for extracting new descriptors of shape,805,0.0,0.0,0.0,0.0,False
+first20_final,PaddleOCR-VL,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,99.8,99.6,99.8,100.0,True
+first20_final,PaddleOCR-VL,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,99.9,99.9,99.9,100.0,True
+first20_final,PaddleOCR-VL,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,99.9,99.9,99.9,100.0,True
+first20_final,PaddleOCR-VL,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,99.7,99.8,99.7,100.0,True
+first20_final,PaddleOCR-VL,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.9,99.9,99.9,100.0,True
+first20_final,PaddleOCR-VL,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,13,Computer-Generated Batik Crack in Real Time,224,100.0,100.0,100.0,,True
+first20_final,PaddleOCR-VL,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.9,100.0,,True
+first20_final,PaddleOCR-VL,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,100.0,100.0,100.0,,True
+first20_final,PaddleOCR-VL,16,Extracting insights from the shape of complex data using topology,1109,100.0,100.0,100.0,,True
+first20_final,PaddleOCR-VL,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.7,99.6,99.7,100.0,True
+first20_final,PaddleOCR-VL,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,19,A behavioral model of cracks and its applications to CG,372,100.0,100.0,100.0,100.0,True
+first20_final,PaddleOCR-VL,20,A transformation for extracting new descriptors of shape,805,99.8,99.8,99.8,100.0,True
+first20_final,OvisOCR3,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,99.8,99.4,99.8,100.0,True
+first20_final,OvisOCR3,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,100.0,98.4,100.0,100.0,True
+first20_final,OvisOCR3,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,100.0,100.0,100.0,True
+first20_final,OvisOCR3,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,99.0,100.0,100.0,True
+first20_final,OvisOCR3,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,100.0,100.0,100.0,100.0,True
+first20_final,OvisOCR3,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,99.4,100.0,100.0,True
+first20_final,OvisOCR3,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,100.0,100.0,100.0,True
+first20_final,OvisOCR3,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,99.8,99.9,99.8,100.0,True
+first20_final,OvisOCR3,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_final,OvisOCR3,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,99.9,99.9,99.9,100.0,True
+first20_final,OvisOCR3,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,92.0,100.0,100.0,False
+first20_final,OvisOCR3,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_final,OvisOCR3,13,Computer-Generated Batik Crack in Real Time,224,100.0,98.7,100.0,,True
+first20_final,OvisOCR3,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,99.9,99.1,99.9,,True
+first20_final,OvisOCR3,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,99.7,99.3,99.7,,True
+first20_final,OvisOCR3,16,Extracting insights from the shape of complex data using topology,1109,100.0,100.0,100.0,,True
+first20_final,OvisOCR3,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.7,91.2,99.7,100.0,False
+first20_final,OvisOCR3,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,100.0,100.0,100.0,True
+first20_final,OvisOCR3,19,A behavioral model of cracks and its applications to CG,372,100.0,100.0,100.0,100.0,True
+first20_final,OvisOCR3,20,A transformation for extracting new descriptors of shape,805,99.9,99.9,99.9,100.0,True
+first20_final,Docling,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,100.0,96.8,100.0,100.0,False
+first20_final,Docling,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,99.9,99.9,99.9,100.0,True
+first20_final,Docling,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,99.7,100.0,100.0,True
+first20_final,Docling,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,99.9,100.0,100.0,True
+first20_final,Docling,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,99.8,99.9,99.8,100.0,True
+first20_final,Docling,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_final,Docling,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,100.0,100.0,100.0,True
+first20_final,Docling,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,100.0,99.8,100.0,100.0,True
+first20_final,Docling,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,100.0,100.0,100.0,100.0,True
+first20_final,Docling,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,100.0,94.4,100.0,100.0,False
+first20_final,Docling,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,100.0,92.0,100.0,100.0,False
+first20_final,Docling,12,Rendering cracks in Batik,260,100.0,100.0,100.0,100.0,True
+first20_final,Docling,13,Computer-Generated Batik Crack in Real Time,224,100.0,100.0,100.0,,True
+first20_final,Docling,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.1,100.0,,True
+first20_final,Docling,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,99.9,99.8,99.9,,True
+first20_final,Docling,16,Extracting insights from the shape of complex data using topology,1109,99.8,99.6,99.8,,True
+first20_final,Docling,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,99.7,99.9,99.7,100.0,True
+first20_final,Docling,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,100.0,100.0,100.0,100.0,True
+first20_final,Docling,19,A behavioral model of cracks and its applications to CG,372,92.5,95.0,93.8,100.0,False
+first20_final,Docling,20,A transformation for extracting new descriptors of shape,805,98.4,98.4,100.0,100.0,False
+first20_final,GROBID,01,Deep leaf-bootstrapping generative adversarial network for structural image data augmentation,1608,81.5,89.2,83.5,75.0,False
+first20_final,GROBID,02,CrackGAN: Pavement Crack Detection Using Partially Accurate Ground Truths Based on Generative Adversarial Learning,1453,99.9,99.9,99.9,100.0,True
+first20_final,GROBID,03,Pavement crack detection algorithm based on generative adversarial network and convolutional neural network under small samples,1473,100.0,100.0,100.0,100.0,True
+first20_final,GROBID,04,Synthetic data augmentation for pixel-wise steel fatigue crack identification using fully convolutional networks,1504,100.0,97.9,100.0,100.0,False
+first20_final,GROBID,05,Image-to-Image Translation-Based Structural Damage Data Augmentation for Infrastructure Inspection Using Unmanned Aerial Vehicle,1259,99.8,99.3,99.8,100.0,True
+first20_final,GROBID,06,Improving Post-Earthquake Crack Detection using Semi-Synthetic Generated Images,689,100.0,100.0,100.0,100.0,True
+first20_final,GROBID,07,Generation of synthetic dataset to improve deep learning models for pavement distress assessment,1378,100.0,97.8,100.0,97.0,False
+first20_final,GROBID,08,Siamese Convolutional Neural Networks to Quantify Crack Pattern Similarity in Masonry Facades,1103,98.5,100.0,98.5,100.0,False
+first20_final,GROBID,09,Road Pavement Crack Detection Using Deep Learning with Synthetic Data,223,0.0,0.0,0.0,0.0,False
+first20_final,GROBID,10,Automatic Detection and Counting System for Pavement Cracks Based on PCGAN and YOLO-MF,1360,0.0,0.0,0.0,0.0,False
+first20_final,GROBID,11,Generative adversarial network for real-time identification and pixel-level annotation of highway pavement distresses,807,78.3,98.4,78.8,60.0,False
+first20_final,GROBID,12,Rendering cracks in Batik,260,18.1,100.0,18.1,100.0,False
+first20_final,GROBID,13,Computer-Generated Batik Crack in Real Time,224,100.0,48.6,100.0,,False
+first20_final,GROBID,14,A data-driven hybrid approach to generate synthetic data for unavailable damage scenarios in welded rails for ultrasonic guided wave monitoring,3018,100.0,99.8,100.0,,True
+first20_final,GROBID,15,Probabilistic analysis and simulation of crack propagation in concrete pavements and surfaces,918,0.0,0.0,0.0,,False
+first20_final,GROBID,16,Extracting insights from the shape of complex data using topology,1109,0.0,0.0,0.0,,False
+first20_final,GROBID,17,Using Wasserstein Distance and Conditionality for Stable and Selective Data Augmentation in Pavement Crack Analysis,3143,0.0,0.0,0.0,0.0,False
+first20_final,GROBID,18,Primitive-based Crack Synthesis with Guidance Vector Field,776,0.0,0.0,0.0,0.0,False
+first20_final,GROBID,19,A behavioral model of cracks and its applications to CG,372,0.0,0.0,0.0,0.0,False
+first20_final,GROBID,20,A transformation for extracting new descriptors of shape,805,0.0,0.0,0.0,0.0,False

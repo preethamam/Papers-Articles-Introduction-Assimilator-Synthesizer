@@ -2,11 +2,11 @@
 
 Progress towards v2.0. The full scope is in [REQUIREMENTS.md](REQUIREMENTS.md).
 
-**Now:** Milestone 1. Last updated: 2026-12-25.
+**Now:** Milestone 1 finished, Milestone 2 next. Last updated: 2026-12-25.
 
 | #  | Milestone         | Status      |
 | -- | ----------------- | ----------- |
-| 1  | Extraction test   | In progress |
+| 1  | Extraction test   | Done        |
 | 2  | Extraction engine | Not started |
 | 3  | References        | Not started |
 | 4  | First GUI         | Not started |
@@ -28,7 +28,8 @@ Find the best tool for reading introductions from PDFs.
 - [x] Choose the tools: PaddleOCR-VL, plus Docling for computers without a GPU
 - [x] Check all 20 introductions by hand
 - [x] Score all 20 papers (PaddleOCR-VL passes 20 of 20 after rule fixes)
-- [ ] Test the rules on papers that were not used to write them
+- [x] Test the rules on 20 papers that were not used to write them (PaddleOCR-VL passed 17 of 20, and 20 of 20 after rule fixes)
+- [x] Document the results in [EXTRACTION-RESULTS.md](EXTRACTION-RESULTS.md)
 
 ## 2. Extraction engine
 

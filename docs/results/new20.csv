@@ -1,0 +1,41 @@
+﻿stage,tool,paper,title,words_in_answer,found,clean,words,cites,pass
+new20_frozen,PaddleOCR-VL,01,Methods for segmenting cracks in 3d images of concrete: A comparison based on semi-synthetic images,1192,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,02,Integrated APC-GAN and AttuNet Framework for Automated Pavement Crack Pixel-Level Segmentation: A New Solution to Small Training Datasets,1479,100.0,99.1,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,03,Accurate Classification of Tunnel Lining Cracks Using Lightweight ShuffleNetV2-1.0-SE Model with DCGAN-Based Data Augmentation and Transfer Learning,985,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,04,Pavement Crack Image Generation and Data Balancing Using Deep Adversarial Generative Networks,960,100.0,100.0,100.0,,True
+new20_frozen,PaddleOCR-VL,05,Unsupervised PG-DDPM-augmented mixed dataset for training an accurate concrete bridge crack detection model under small samples,1733,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,06,Modeling cracks and fractures,1226,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,07,Generating Surface Crack Patterns,423,100.0,100.0,100.0,,True
+new20_frozen,PaddleOCR-VL,08,Crack pattern formation in thin film lithium-ion battery electrodes,368,100.0,96.1,100.0,,False
+new20_frozen,PaddleOCR-VL,09,Procedural models for cartoon cracks and fractures animations,393,91.3,100.0,91.3,,False
+new20_frozen,PaddleOCR-VL,10,Adaptive tearing and cracking of thin sheets,676,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,11,A Method for 3D Rock Fracturing Simulation Based Havok,367,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,12,Design with Minimal Intervention: Drawing with Light and Cracks,477,100.0,95.2,100.0,100.0,False
+new20_frozen,PaddleOCR-VL,13,Stable and realistic crack pattern generation using a cracking node method,1220,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,14,Physics based graphics models in 3D synthetic environments as autonomous vision-based inspection testbeds,1150,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,15,Synthetic data augmentation for high-resolution X-ray welding defect detection and classification based on a small number of real samples,1152,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,16,Quantifying Topological Uncertainty in Fractured Systems using Graph Theory and Machine Learning,974,100.0,100.0,100.0,,True
+new20_frozen,PaddleOCR-VL,17,A graph-theoretic approach for multiscale modeling and prediction of crack propagation in polycrystalline materials,1514,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,18,Geodesic Geometry on Graphs,776,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,19,Graph neural networks for simulating crack coalescence and propagation in brittle materials,1123,100.0,100.0,100.0,100.0,True
+new20_frozen,PaddleOCR-VL,20,An efficient composite graph theory and machine learning method for estimating fracture,1214,100.0,100.0,100.0,100.0,True
+new20_frozen,Docling,01,Methods for segmenting cracks in 3d images of concrete: A comparison based on semi-synthetic images,1192,100.0,100.0,100.0,100.0,True
+new20_frozen,Docling,02,Integrated APC-GAN and AttuNet Framework for Automated Pavement Crack Pixel-Level Segmentation: A New Solution to Small Training Datasets,1479,99.9,99.9,99.9,100.0,True
+new20_frozen,Docling,03,Accurate Classification of Tunnel Lining Cracks Using Lightweight ShuffleNetV2-1.0-SE Model with DCGAN-Based Data Augmentation and Transfer Learning,985,100.0,83.8,100.0,100.0,False
+new20_frozen,Docling,04,Pavement Crack Image Generation and Data Balancing Using Deep Adversarial Generative Networks,960,100.0,100.0,100.0,,True
+new20_frozen,Docling,05,Unsupervised PG-DDPM-augmented mixed dataset for training an accurate concrete bridge crack detection model under small samples,1733,100.0,100.0,100.0,100.0,True
+new20_frozen,Docling,06,Modeling cracks and fractures,1226,99.8,90.4,99.8,100.0,False
+new20_frozen,Docling,07,Generating Surface Crack Patterns,423,100.0,100.0,100.0,,True
+new20_frozen,Docling,08,Crack pattern formation in thin film lithium-ion battery electrodes,368,100.0,96.1,100.0,,False
+new20_frozen,Docling,09,Procedural models for cartoon cracks and fractures animations,393,100.0,94.0,100.0,,False
+new20_frozen,Docling,10,Adaptive tearing and cracking of thin sheets,676,100.0,100.0,100.0,100.0,True
+new20_frozen,Docling,11,A Method for 3D Rock Fracturing Simulation Based Havok,367,100.0,95.3,100.0,100.0,False
+new20_frozen,Docling,12,Design with Minimal Intervention: Drawing with Light and Cracks,477,100.0,100.0,100.0,100.0,True
+new20_frozen,Docling,13,Stable and realistic crack pattern generation using a cracking node method,1220,100.0,100.0,100.0,100.0,True
+new20_frozen,Docling,14,Physics based graphics models in 3D synthetic environments as autonomous vision-based inspection testbeds,1150,100.0,73.1,100.0,100.0,False
+new20_frozen,Docling,15,Synthetic data augmentation for high-resolution X-ray welding defect detection and classification based on a small number of real samples,1152,99.9,99.8,99.9,100.0,True
+new20_frozen,Docling,16,Quantifying Topological Uncertainty in Fractured Systems using Graph Theory and Machine Learning,974,100.0,99.5,100.0,,True
+new20_frozen,Docling,17,A graph-theoretic approach for multiscale modeling and prediction of crack propagation in polycrystalline materials,1514,98.7,99.7,98.7,100.0,False
+new20_frozen,Docling,18,Geodesic Geometry on Graphs,776,98.2,96.5,98.2,100.0,False
+new20_frozen,Docling,19,Graph neural networks for simulating crack coalescence and propagation in brittle materials,1123,99.3,99.5,99.5,100.0,True
+new20_frozen,Docling,20,An efficient composite graph theory and machine learning method for estimating fracture,1214,99.8,99.7,99.8,100.0,True
