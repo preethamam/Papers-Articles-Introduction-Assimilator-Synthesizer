@@ -24,6 +24,7 @@ NEXT_SECTION = re.compile(
 
 ABSTRACT_WORDS = 60  # the first paragraph this long after the title is taken to be the abstract
 GUESS_WORDS = 150  # a guessed introduction shorter than this is rejected
+SHORT_WORDS = 12  # a guessed introduction can't start with a shorter line, such as an author's name or job title
 EMPTY_WORDS = 30  # a section shorter than this counts as empty
 ABOVE_WORDS = 50
 
@@ -147,7 +148,7 @@ def _guess(markdown):
     title = next((i for i, line in enumerate(lines) if split_heading(line)), None)
     if title is None:
         return ""
-    after_abstract = False
+    after_abstract = started = False
     kept = []
     for line in lines[title + 1:]:
         heading = split_heading(line)
@@ -159,8 +160,14 @@ def _guess(markdown):
             if after_abstract and len(heading[1].split()) > 1:  # not stray labels such as OPEN
                 kept.append(line)
         elif after_abstract:
-            if not KEYWORDS.match(line):
-                kept.append(line)
+            if KEYWORDS.match(line):
+                continue
+            if not started and line.strip():
+                started = len(line.split()) >= SHORT_WORDS
+                if not started:
+                    kept.clear()  # also drops the heading above it, such as "About the authors"
+                    continue
+            kept.append(line)
         elif len(line.split()) >= ABSTRACT_WORDS and not reason(line):
             after_abstract = True
     return ""

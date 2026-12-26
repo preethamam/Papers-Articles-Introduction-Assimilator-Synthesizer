@@ -2,12 +2,12 @@
 
 Progress towards v2.0. The full scope is in [REQUIREMENTS.md](REQUIREMENTS.md).
 
-**Now:** Milestone 2. Last updated: 2026-12-25.
+**Now:** Milestone 3 is next. Last updated: 2026-12-25.
 
 | #  | Milestone         | Status      |
 | -- | ----------------- | ----------- |
 | 1  | Extraction test   | Done        |
-| 2  | Extraction engine | In progress |
+| 2  | Extraction engine | Done        |
 | 3  | References        | Not started |
 | 4  | First GUI         | Not started |
 | 5  | Drafting          | Not started |
@@ -42,7 +42,7 @@ Turn the test scripts into a reliable part of the app.
 - [x] Process papers in parallel (target: 50 papers in 5 to 10 minutes; about 8 minutes on one GPU)
 - [x] Use every GPU, or 80% of the processor threads when there is no GPU
 - [x] Run on a folder of 66 papers (58 ok, 8 to review, 0 failed)
-- [ ] Check a sample of those papers by hand
+- [x] Check 17 of those papers by hand (16 correct, including all 10 picked at random from those marked ok; the other one was flagged and is now fixed)
 
 ## 3. References
 

@@ -26,6 +26,7 @@ W200 = " ".join(["word"] * 200)
     (f"## Keywords\n\na, b\n\n{W60}\n\n## 1 Introduction\n## 2 X\nB", W60, "recovered"),
     (f"# T\nabs\n\nKey words: a, b\n\n{W60}\n\n## 1. Introduction\n\n## 2. Related\nB", W60, "recovered"),
     (f"# T\nA. Author\n\n{W60}\n\n{W200}\n\n## Results\nB", W200, "guessed"),
+    (f"# T\n\n{W60}\n\n## About the authors\n\nA. Author (left)\n\nChief Scientist, X\n\n{W200}\n\n## Results\nB", W200, "guessed"),
     (f"# T\n\n{W60}\n\n{W200}\n\n## Topic\nmore", "", "no_heading"),  # no clear end
 ])
 def test_slicer(markdown, text, status):
